@@ -1,0 +1,17 @@
+{
+  "name": "월령관 · 2027 사주 재물운",
+  "short_name": "월령관",
+  "description": "생년월일시로 읽는 2027 정미년 사주 재물운, 월별 골든타임, 오늘의 일진 운세",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#07060a",
+  "theme_color": "#07060a",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
